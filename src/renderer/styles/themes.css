@@ -1,0 +1,142 @@
+/* ============================================================
+   ShadowGraph — Color Themes
+   Applied via data-theme attribute on .app-container
+   ============================================================ */
+
+/* ── Violet (нежно-фиолетовая) ── */
+[data-theme="violet"] {
+  --bg-primary: #12101a;
+  --bg-secondary: #181520;
+  --bg-tertiary: #1e1b28;
+  --bg-elevated: #262232;
+  --bg-hover: #302b3e;
+  --bg-active: #3a3448;
+  --bg-card: #1e1b28;
+  --text-primary: #e2dff0;
+  --text-secondary: #9690ad;
+  --text-muted: #6b6580;
+  --text-accent: #b4a0e8;
+  --border: #2e2a3c;
+  --border-subtle: #231f30;
+  --accent: #b4a0e8;
+  --accent-hover: #c7b8f0;
+  --accent-muted: rgba(180, 160, 232, 0.15);
+  --danger: #e87090;
+  --success: #8ecf72;
+  --warning: #e0b868;
+  --shadow-sm: 0 1px 3px rgba(0,0,0,0.4);
+  --shadow-md: 0 4px 12px rgba(0,0,0,0.5);
+  --shadow-lg: 0 8px 30px rgba(0,0,0,0.6);
+}
+
+/* ── Crimson (чёрно-красная) ── */
+[data-theme="crimson"] {
+  --bg-primary: #0e0a0a;
+  --bg-secondary: #161010;
+  --bg-tertiary: #1c1414;
+  --bg-elevated: #241a1a;
+  --bg-hover: #2e2020;
+  --bg-active: #382828;
+  --bg-card: #1c1414;
+  --text-primary: #e8dede;
+  --text-secondary: #a08888;
+  --text-muted: #705858;
+  --text-accent: #e85050;
+  --border: #2c1e1e;
+  --border-subtle: #221818;
+  --accent: #e85050;
+  --accent-hover: #f06868;
+  --accent-muted: rgba(232, 80, 80, 0.14);
+  --danger: #f76e6e;
+  --success: #8ecf72;
+  --warning: #e0a048;
+  --shadow-sm: 0 1px 3px rgba(0,0,0,0.5);
+  --shadow-md: 0 4px 12px rgba(0,0,0,0.6);
+  --shadow-lg: 0 8px 30px rgba(0,0,0,0.7);
+}
+
+/* ── Amber (тёплая оранжевая) ── */
+[data-theme="amber"] {
+  --bg-primary: #12100a;
+  --bg-secondary: #1a1610;
+  --bg-tertiary: #201c14;
+  --bg-elevated: #28221a;
+  --bg-hover: #322a20;
+  --bg-active: #3c3228;
+  --bg-card: #201c14;
+  --text-primary: #ece4d4;
+  --text-secondary: #a89878;
+  --text-muted: #786850;
+  --text-accent: #e8a840;
+  --border: #2c2618;
+  --border-subtle: #241e12;
+  --accent: #e8a840;
+  --accent-hover: #f0b858;
+  --accent-muted: rgba(232, 168, 64, 0.14);
+  --danger: #e87060;
+  --success: #a0c860;
+  --warning: #e8c040;
+  --shadow-sm: 0 1px 3px rgba(0,0,0,0.4);
+  --shadow-md: 0 4px 12px rgba(0,0,0,0.5);
+  --shadow-lg: 0 8px 30px rgba(0,0,0,0.6);
+}
+
+/* ── Ocean (глубокая сине-бирюзовая) ── */
+[data-theme="ocean"] {
+  --bg-primary: #0a1014;
+  --bg-secondary: #101820;
+  --bg-tertiary: #142028;
+  --bg-elevated: #1a2830;
+  --bg-hover: #223040;
+  --bg-active: #2a3848;
+  --bg-card: #142028;
+  --text-primary: #d8e8f0;
+  --text-secondary: #7898a8;
+  --text-muted: #506878;
+  --text-accent: #50c8e8;
+  --border: #1e3040;
+  --border-subtle: #162430;
+  --accent: #50c8e8;
+  --accent-hover: #68d8f0;
+  --accent-muted: rgba(80, 200, 232, 0.14);
+  --danger: #e87070;
+  --success: #60d898;
+  --warning: #e0c060;
+  --shadow-sm: 0 1px 3px rgba(0,0,0,0.4);
+  --shadow-md: 0 4px 12px rgba(0,0,0,0.5);
+  --shadow-lg: 0 8px 30px rgba(0,0,0,0.6);
+}
+
+/* ── Theme swatches for settings ── */
+.theme-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 6px;
+  margin-top: 4px;
+}
+
+.theme-swatch {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 8px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  font-size: var(--font-size-xs);
+  color: var(--text-secondary);
+  background: var(--bg-tertiary);
+  font-family: inherit;
+  transition: all var(--transition-fast);
+}
+.theme-swatch:hover { border-color: var(--text-muted); }
+.theme-swatch.active {
+  border-color: var(--accent);
+  color: var(--accent);
+  background: var(--accent-muted);
+}
+.theme-swatch-dot {
+  width: 12px; height: 12px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
